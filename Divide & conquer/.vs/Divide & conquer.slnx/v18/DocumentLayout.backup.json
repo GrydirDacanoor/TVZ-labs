@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bornd\\source\\repos\\Divide \u0026 conquer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5313424A-7F48-4692-8735-88EFAFC9BBB0}|Divide \u0026 conquer\\Divide \u0026 conquer.vcxproj|C:\\Users\\bornd\\source\\repos\\Divide \u0026 conquer\\Divide \u0026 conquer\\Divide \u0026 conquer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5313424A-7F48-4692-8735-88EFAFC9BBB0}|Divide \u0026 conquer\\Divide \u0026 conquer.vcxproj|solutionrelative:Divide \u0026 conquer\\Divide \u0026 conquer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Divide \u0026 conquer.cpp",
+              "DocumentMoniker": "C:\\Users\\bornd\\source\\repos\\Divide \u0026 conquer\\Divide \u0026 conquer\\Divide \u0026 conquer.cpp",
+              "RelativeDocumentMoniker": "Divide \u0026 conquer\\Divide \u0026 conquer.cpp",
+              "ToolTip": "C:\\Users\\bornd\\source\\repos\\Divide \u0026 conquer\\Divide \u0026 conquer\\Divide \u0026 conquer.cpp",
+              "RelativeToolTip": "Divide \u0026 conquer\\Divide \u0026 conquer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T21:28:23.656Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

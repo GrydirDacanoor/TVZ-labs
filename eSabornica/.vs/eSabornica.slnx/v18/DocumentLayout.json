@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bornd\\source\\repos\\eSabornica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79E5DD99-0D8E-495A-9AC1-16A918E8574B}|eSabornica\\eSabornica.vcxproj|C:\\Users\\bornd\\source\\repos\\eSabornica\\eSabornica\\eSabornica.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{79E5DD99-0D8E-495A-9AC1-16A918E8574B}|eSabornica\\eSabornica.vcxproj|solutionrelative:eSabornica\\eSabornica.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eSabornica.cpp",
+              "DocumentMoniker": "C:\\Users\\bornd\\source\\repos\\eSabornica\\eSabornica\\eSabornica.cpp",
+              "RelativeDocumentMoniker": "eSabornica\\eSabornica.cpp",
+              "ToolTip": "C:\\Users\\bornd\\source\\repos\\eSabornica\\eSabornica\\eSabornica.cpp",
+              "RelativeToolTip": "eSabornica\\eSabornica.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T23:36:47.279Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
